@@ -1,0 +1,31 @@
+ResponseDate,Region,Product,Rating,NPS_Category,Channel,Comment
+2024-01-18,North America,Contoso UltraBook 14,5,Promoter,Retail,"Fantastic battery life, easily lasts a full workday."
+2024-01-22,Europe,Contoso ProBook 16,4,Passive,Reseller,Powerful machine but the fan is a little loud under load.
+2024-02-03,Asia Pacific,Contoso 27-inch 4K Monitor,5,Promoter,Online,Crisp display and great value for the price.
+2024-02-11,Latin America,Contoso Wireless Mouse,2,Detractor,Online,"Stopped connecting after two weeks, disappointing."
+2024-02-19,North America,Contoso USB-C Docking Station,3,Detractor,Reseller,"Works, but shipping took far longer than promised."
+2024-03-02,Europe,Contoso UltraBook 14,5,Promoter,Retail,Lightweight and fast. Support answered my question in minutes.
+2024-03-15,Asia Pacific,Contoso Office Suite (annual),4,Passive,Online,"Good features, though activation was a bit confusing."
+2024-03-27,North America,Contoso ProBook 16,5,Promoter,Reseller,Best laptop we have deployed for our engineering team.
+2024-04-06,Latin America,Contoso 27-inch 4K Monitor,3,Detractor,Online,Nice screen but the price feels high for our market.
+2024-04-18,Europe,Contoso Wireless Mouse,4,Passive,Retail,Comfortable and reliable for everyday use.
+2024-05-01,Asia Pacific,Contoso USB-C Docking Station,2,Detractor,Online,Overheats when charging the laptop and running two monitors.
+2024-05-14,North America,Contoso UltraBook 14,4,Passive,Online,"Love it overall, wish it had one more USB-A port."
+2024-05-23,Latin America,Contoso Office Suite (annual),1,Detractor,Reseller,"Renewal pricing increased sharply, considering alternatives."
+2024-06-04,Europe,Contoso ProBook 16,5,Promoter,Retail,Excellent build quality and the support team is responsive.
+2024-06-17,Asia Pacific,Contoso UltraBook 14,5,Promoter,Online,"Battery life is outstanding, highly recommend."
+2024-07-02,North America,Contoso 27-inch 4K Monitor,4,Passive,Reseller,Great picture; setup instructions could be clearer.
+2024-07-15,Latin America,Contoso Wireless Mouse,3,Detractor,Online,Fine for the price but scroll wheel feels cheap.
+2024-07-28,Europe,Contoso USB-C Docking Station,5,Promoter,Retail,"Rock solid, drives two 4K monitors without issues."
+2024-08-09,Asia Pacific,Contoso ProBook 16,2,Detractor,Online,"Arrived with a scratched lid, returns process was slow."
+2024-08-21,North America,Contoso Office Suite (annual),4,Passive,Online,"Solid value, the collaboration tools save us time."
+2024-09-03,Europe,Contoso UltraBook 14,5,Promoter,Reseller,Premium feel and very quiet. Customers love it.
+2024-09-16,Latin America,Contoso ProBook 16,3,Detractor,Reseller,Good performance but delivery to our region was delayed.
+2024-09-29,Asia Pacific,Contoso Wireless Mouse,4,Passive,Retail,Reliable connection and comfortable grip.
+2024-10-11,North America,Contoso 27-inch 4K Monitor,5,Promoter,Online,"Best monitor at this price point, colors are accurate."
+2024-10-24,Europe,Contoso Office Suite (annual),2,Detractor,Online,Frequent update prompts interrupt my workflow.
+2024-11-05,Asia Pacific,Contoso UltraBook 14,4,Passive,Reseller,Great laptop; battery is good but not as long as advertised.
+2024-11-18,Latin America,Contoso USB-C Docking Station,5,Promoter,Retail,"Exactly what our office needed, easy to set up."
+2024-12-02,North America,Contoso ProBook 16,5,Promoter,Online,"Fast, durable, and the warranty gives peace of mind."
+2024-12-13,Europe,Contoso 27-inch 4K Monitor,4,Passive,Reseller,"Sharp display, though stand wobbles slightly."
+2024-12-20,Asia Pacific,Contoso Office Suite (annual),3,Detractor,Online,"Useful, but I expected more templates included."

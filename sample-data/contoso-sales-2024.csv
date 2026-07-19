@@ -1,0 +1,97 @@
+OrderDate,Quarter,Region,Country,Product,Category,UnitsSold,UnitPrice,Discount,Revenue
+2024-02-15,Q1,North America,United States,Contoso UltraBook 14,Laptops,56,1200.0,0.1,60480.0
+2024-02-15,Q1,North America,United States,Contoso ProBook 16,Laptops,35,1650.0,0.1,51975.0
+2024-02-15,Q1,North America,United States,Contoso 27-inch 4K Monitor,Monitors,84,449.0,0.05,35830.2
+2024-02-15,Q1,North America,United States,Contoso Wireless Mouse,Accessories,280,29.99,0.0,8397.2
+2024-02-15,Q1,North America,United States,Contoso USB-C Docking Station,Accessories,112,189.0,0.0,21168.0
+2024-02-15,Q1,North America,United States,Contoso Office Suite (annual),Software,210,99.0,0.15,17671.5
+2024-05-20,Q2,North America,United States,Contoso UltraBook 14,Laptops,64,1200.0,0.1,69120.0
+2024-05-20,Q2,North America,United States,Contoso ProBook 16,Laptops,40,1650.0,0.1,59400.0
+2024-05-20,Q2,North America,United States,Contoso 27-inch 4K Monitor,Monitors,97,449.0,0.05,41375.35
+2024-05-20,Q2,North America,United States,Contoso Wireless Mouse,Accessories,322,29.99,0.0,9656.78
+2024-05-20,Q2,North America,United States,Contoso USB-C Docking Station,Accessories,129,189.0,0.0,24381.0
+2024-05-20,Q2,North America,United States,Contoso Office Suite (annual),Software,241,99.0,0.15,20280.15
+2024-08-12,Q3,North America,United States,Contoso UltraBook 14,Laptops,59,1200.0,0.1,63720.0
+2024-08-12,Q3,North America,United States,Contoso ProBook 16,Laptops,37,1650.0,0.1,54945.0
+2024-08-12,Q3,North America,United States,Contoso 27-inch 4K Monitor,Monitors,88,449.0,0.05,37536.4
+2024-08-12,Q3,North America,United States,Contoso Wireless Mouse,Accessories,294,29.99,0.0,8817.06
+2024-08-12,Q3,North America,United States,Contoso USB-C Docking Station,Accessories,118,189.0,0.0,22302.0
+2024-08-12,Q3,North America,United States,Contoso Office Suite (annual),Software,220,99.0,0.15,18513.0
+2024-11-08,Q4,North America,United States,Contoso UltraBook 14,Laptops,76,1200.0,0.1,82080.0
+2024-11-08,Q4,North America,United States,Contoso ProBook 16,Laptops,47,1650.0,0.1,69795.0
+2024-11-08,Q4,North America,United States,Contoso 27-inch 4K Monitor,Monitors,113,449.0,0.05,48200.15
+2024-11-08,Q4,North America,United States,Contoso Wireless Mouse,Accessories,378,29.99,0.0,11336.22
+2024-11-08,Q4,North America,United States,Contoso USB-C Docking Station,Accessories,151,189.0,0.0,28539.0
+2024-11-08,Q4,North America,United States,Contoso Office Suite (annual),Software,284,99.0,0.15,23898.6
+2024-02-15,Q1,Europe,Germany,Contoso UltraBook 14,Laptops,44,1200.0,0.1,47520.0
+2024-02-15,Q1,Europe,Germany,Contoso ProBook 16,Laptops,28,1650.0,0.1,41580.0
+2024-02-15,Q1,Europe,Germany,Contoso 27-inch 4K Monitor,Monitors,66,449.0,0.05,28152.3
+2024-02-15,Q1,Europe,Germany,Contoso Wireless Mouse,Accessories,220,29.99,0.0,6597.8
+2024-02-15,Q1,Europe,Germany,Contoso USB-C Docking Station,Accessories,88,189.0,0.0,16632.0
+2024-02-15,Q1,Europe,Germany,Contoso Office Suite (annual),Software,165,99.0,0.15,13884.75
+2024-05-20,Q2,Europe,Germany,Contoso UltraBook 14,Laptops,51,1200.0,0.1,55080.0
+2024-05-20,Q2,Europe,Germany,Contoso ProBook 16,Laptops,32,1650.0,0.1,47520.0
+2024-05-20,Q2,Europe,Germany,Contoso 27-inch 4K Monitor,Monitors,76,449.0,0.05,32417.8
+2024-05-20,Q2,Europe,Germany,Contoso Wireless Mouse,Accessories,253,29.99,0.0,7587.47
+2024-05-20,Q2,Europe,Germany,Contoso USB-C Docking Station,Accessories,101,189.0,0.0,19089.0
+2024-05-20,Q2,Europe,Germany,Contoso Office Suite (annual),Software,190,99.0,0.15,15988.5
+2024-08-12,Q3,Europe,Germany,Contoso UltraBook 14,Laptops,46,1200.0,0.1,49680.0
+2024-08-12,Q3,Europe,Germany,Contoso ProBook 16,Laptops,29,1650.0,0.1,43065.0
+2024-08-12,Q3,Europe,Germany,Contoso 27-inch 4K Monitor,Monitors,69,449.0,0.05,29431.95
+2024-08-12,Q3,Europe,Germany,Contoso Wireless Mouse,Accessories,231,29.99,0.0,6927.69
+2024-08-12,Q3,Europe,Germany,Contoso USB-C Docking Station,Accessories,92,189.0,0.0,17388.0
+2024-08-12,Q3,Europe,Germany,Contoso Office Suite (annual),Software,173,99.0,0.15,14557.95
+2024-11-08,Q4,Europe,Germany,Contoso UltraBook 14,Laptops,59,1200.0,0.1,63720.0
+2024-11-08,Q4,Europe,Germany,Contoso ProBook 16,Laptops,37,1650.0,0.1,54945.0
+2024-11-08,Q4,Europe,Germany,Contoso 27-inch 4K Monitor,Monitors,89,449.0,0.05,37962.95
+2024-11-08,Q4,Europe,Germany,Contoso Wireless Mouse,Accessories,297,29.99,0.0,8907.03
+2024-11-08,Q4,Europe,Germany,Contoso USB-C Docking Station,Accessories,119,189.0,0.0,22491.0
+2024-11-08,Q4,Europe,Germany,Contoso Office Suite (annual),Software,223,99.0,0.15,18765.45
+2024-02-15,Q1,Asia Pacific,Australia,Contoso UltraBook 14,Laptops,36,1200.0,0.1,38880.0
+2024-02-15,Q1,Asia Pacific,Australia,Contoso ProBook 16,Laptops,22,1650.0,0.1,32670.0
+2024-02-15,Q1,Asia Pacific,Australia,Contoso 27-inch 4K Monitor,Monitors,54,449.0,0.05,23033.7
+2024-02-15,Q1,Asia Pacific,Australia,Contoso Wireless Mouse,Accessories,180,29.99,0.0,5398.2
+2024-02-15,Q1,Asia Pacific,Australia,Contoso USB-C Docking Station,Accessories,72,189.0,0.0,13608.0
+2024-02-15,Q1,Asia Pacific,Australia,Contoso Office Suite (annual),Software,135,99.0,0.15,11360.25
+2024-05-20,Q2,Asia Pacific,Australia,Contoso UltraBook 14,Laptops,41,1200.0,0.1,44280.0
+2024-05-20,Q2,Asia Pacific,Australia,Contoso ProBook 16,Laptops,26,1650.0,0.1,38610.0
+2024-05-20,Q2,Asia Pacific,Australia,Contoso 27-inch 4K Monitor,Monitors,62,449.0,0.05,26446.1
+2024-05-20,Q2,Asia Pacific,Australia,Contoso Wireless Mouse,Accessories,207,29.99,0.0,6207.93
+2024-05-20,Q2,Asia Pacific,Australia,Contoso USB-C Docking Station,Accessories,83,189.0,0.0,15687.0
+2024-05-20,Q2,Asia Pacific,Australia,Contoso Office Suite (annual),Software,155,99.0,0.15,13043.25
+2024-08-12,Q3,Asia Pacific,Australia,Contoso UltraBook 14,Laptops,38,1200.0,0.1,41040.0
+2024-08-12,Q3,Asia Pacific,Australia,Contoso ProBook 16,Laptops,24,1650.0,0.1,35640.0
+2024-08-12,Q3,Asia Pacific,Australia,Contoso 27-inch 4K Monitor,Monitors,57,449.0,0.05,24313.35
+2024-08-12,Q3,Asia Pacific,Australia,Contoso Wireless Mouse,Accessories,189,29.99,0.0,5668.11
+2024-08-12,Q3,Asia Pacific,Australia,Contoso USB-C Docking Station,Accessories,76,189.0,0.0,14364.0
+2024-08-12,Q3,Asia Pacific,Australia,Contoso Office Suite (annual),Software,142,99.0,0.15,11949.3
+2024-11-08,Q4,Asia Pacific,Australia,Contoso UltraBook 14,Laptops,49,1200.0,0.1,52920.0
+2024-11-08,Q4,Asia Pacific,Australia,Contoso ProBook 16,Laptops,30,1650.0,0.1,44550.0
+2024-11-08,Q4,Asia Pacific,Australia,Contoso 27-inch 4K Monitor,Monitors,73,449.0,0.05,31138.15
+2024-11-08,Q4,Asia Pacific,Australia,Contoso Wireless Mouse,Accessories,243,29.99,0.0,7287.57
+2024-11-08,Q4,Asia Pacific,Australia,Contoso USB-C Docking Station,Accessories,97,189.0,0.0,18333.0
+2024-11-08,Q4,Asia Pacific,Australia,Contoso Office Suite (annual),Software,182,99.0,0.15,15315.3
+2024-02-15,Q1,Latin America,Brazil,Contoso UltraBook 14,Laptops,24,1200.0,0.1,25920.0
+2024-02-15,Q1,Latin America,Brazil,Contoso ProBook 16,Laptops,15,1650.0,0.1,22275.0
+2024-02-15,Q1,Latin America,Brazil,Contoso 27-inch 4K Monitor,Monitors,36,449.0,0.05,15355.8
+2024-02-15,Q1,Latin America,Brazil,Contoso Wireless Mouse,Accessories,120,29.99,0.0,3598.8
+2024-02-15,Q1,Latin America,Brazil,Contoso USB-C Docking Station,Accessories,48,189.0,0.0,9072.0
+2024-02-15,Q1,Latin America,Brazil,Contoso Office Suite (annual),Software,90,99.0,0.15,7573.5
+2024-05-20,Q2,Latin America,Brazil,Contoso UltraBook 14,Laptops,28,1200.0,0.1,30240.0
+2024-05-20,Q2,Latin America,Brazil,Contoso ProBook 16,Laptops,17,1650.0,0.1,25245.0
+2024-05-20,Q2,Latin America,Brazil,Contoso 27-inch 4K Monitor,Monitors,41,449.0,0.05,17488.55
+2024-05-20,Q2,Latin America,Brazil,Contoso Wireless Mouse,Accessories,138,29.99,0.0,4138.62
+2024-05-20,Q2,Latin America,Brazil,Contoso USB-C Docking Station,Accessories,55,189.0,0.0,10395.0
+2024-05-20,Q2,Latin America,Brazil,Contoso Office Suite (annual),Software,103,99.0,0.15,8667.45
+2024-08-12,Q3,Latin America,Brazil,Contoso UltraBook 14,Laptops,25,1200.0,0.1,27000.0
+2024-08-12,Q3,Latin America,Brazil,Contoso ProBook 16,Laptops,16,1650.0,0.1,23760.0
+2024-08-12,Q3,Latin America,Brazil,Contoso 27-inch 4K Monitor,Monitors,38,449.0,0.05,16208.9
+2024-08-12,Q3,Latin America,Brazil,Contoso Wireless Mouse,Accessories,126,29.99,0.0,3778.74
+2024-08-12,Q3,Latin America,Brazil,Contoso USB-C Docking Station,Accessories,50,189.0,0.0,9450.0
+2024-08-12,Q3,Latin America,Brazil,Contoso Office Suite (annual),Software,94,99.0,0.15,7910.1
+2024-11-08,Q4,Latin America,Brazil,Contoso UltraBook 14,Laptops,32,1200.0,0.1,34560.0
+2024-11-08,Q4,Latin America,Brazil,Contoso ProBook 16,Laptops,20,1650.0,0.1,29700.0
+2024-11-08,Q4,Latin America,Brazil,Contoso 27-inch 4K Monitor,Monitors,49,449.0,0.05,20900.95
+2024-11-08,Q4,Latin America,Brazil,Contoso Wireless Mouse,Accessories,162,29.99,0.0,4858.38
+2024-11-08,Q4,Latin America,Brazil,Contoso USB-C Docking Station,Accessories,65,189.0,0.0,12285.0
+2024-11-08,Q4,Latin America,Brazil,Contoso Office Suite (annual),Software,122,99.0,0.15,10266.3

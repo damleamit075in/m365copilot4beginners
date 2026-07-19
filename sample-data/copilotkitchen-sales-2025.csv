@@ -1,0 +1,97 @@
+OrderDate,Quarter,Region,Country,Product,Category,UnitsSold,UnitPrice,Discount,Revenue
+2025-02-14,Q1,North America,United States,PrecisionChef Smart Oven,Appliances,40,899.0,0.1,32364.0
+2025-02-14,Q1,North America,United States,TurboBlend Pro Blender,Appliances,70,249.0,0.1,15687.0
+2025-02-14,Q1,North America,United States,SmartSizzle Air Fryer,Appliances,120,179.0,0.1,19332.0
+2025-02-14,Q1,North America,United States,ChefGrip Knife Set,Accessories,90,129.0,0.05,11029.5
+2025-02-14,Q1,North America,United States,Weeknight Meal Kit (monthly),Meal Kits,520,59.0,0.0,30680.0
+2025-02-14,Q1,North America,United States,KitchenOS App (annual),Software,300,79.0,0.15,20145.0
+2025-05-16,Q2,North America,United States,PrecisionChef Smart Oven,Appliances,45,899.0,0.1,36409.5
+2025-05-16,Q2,North America,United States,TurboBlend Pro Blender,Appliances,78,249.0,0.1,17479.8
+2025-05-16,Q2,North America,United States,SmartSizzle Air Fryer,Appliances,134,179.0,0.1,21587.4
+2025-05-16,Q2,North America,United States,ChefGrip Knife Set,Accessories,101,129.0,0.05,12377.55
+2025-05-16,Q2,North America,United States,Weeknight Meal Kit (monthly),Meal Kits,582,59.0,0.0,34338.0
+2025-05-16,Q2,North America,United States,KitchenOS App (annual),Software,336,79.0,0.15,22562.4
+2025-08-15,Q3,North America,United States,PrecisionChef Smart Oven,Appliances,43,899.0,0.1,34791.3
+2025-08-15,Q3,North America,United States,TurboBlend Pro Blender,Appliances,76,249.0,0.1,17031.6
+2025-08-15,Q3,North America,United States,SmartSizzle Air Fryer,Appliances,130,179.0,0.1,20943.0
+2025-08-15,Q3,North America,United States,ChefGrip Knife Set,Accessories,97,129.0,0.05,11887.35
+2025-08-15,Q3,North America,United States,Weeknight Meal Kit (monthly),Meal Kits,562,59.0,0.0,33158.0
+2025-08-15,Q3,North America,United States,KitchenOS App (annual),Software,324,79.0,0.15,21756.6
+2025-11-14,Q4,North America,United States,PrecisionChef Smart Oven,Appliances,54,899.0,0.1,43691.4
+2025-11-14,Q4,North America,United States,TurboBlend Pro Blender,Appliances,94,249.0,0.1,21065.4
+2025-11-14,Q4,North America,United States,SmartSizzle Air Fryer,Appliances,162,179.0,0.1,26098.2
+2025-11-14,Q4,North America,United States,ChefGrip Knife Set,Accessories,122,129.0,0.05,14951.1
+2025-11-14,Q4,North America,United States,Weeknight Meal Kit (monthly),Meal Kits,702,59.0,0.0,41418.0
+2025-11-14,Q4,North America,United States,KitchenOS App (annual),Software,405,79.0,0.15,27195.75
+2025-02-14,Q1,Europe,Germany,PrecisionChef Smart Oven,Appliances,30,899.0,0.1,24273.0
+2025-02-14,Q1,Europe,Germany,TurboBlend Pro Blender,Appliances,52,249.0,0.1,11653.2
+2025-02-14,Q1,Europe,Germany,SmartSizzle Air Fryer,Appliances,90,179.0,0.1,14499.0
+2025-02-14,Q1,Europe,Germany,ChefGrip Knife Set,Accessories,68,129.0,0.05,8333.4
+2025-02-14,Q1,Europe,Germany,Weeknight Meal Kit (monthly),Meal Kits,390,59.0,0.0,23010.0
+2025-02-14,Q1,Europe,Germany,KitchenOS App (annual),Software,225,79.0,0.15,15108.75
+2025-05-16,Q2,Europe,Germany,PrecisionChef Smart Oven,Appliances,34,899.0,0.1,27509.4
+2025-05-16,Q2,Europe,Germany,TurboBlend Pro Blender,Appliances,59,249.0,0.1,13221.9
+2025-05-16,Q2,Europe,Germany,SmartSizzle Air Fryer,Appliances,101,179.0,0.1,16271.1
+2025-05-16,Q2,Europe,Germany,ChefGrip Knife Set,Accessories,76,129.0,0.05,9313.8
+2025-05-16,Q2,Europe,Germany,Weeknight Meal Kit (monthly),Meal Kits,437,59.0,0.0,25783.0
+2025-05-16,Q2,Europe,Germany,KitchenOS App (annual),Software,252,79.0,0.15,16921.8
+2025-08-15,Q3,Europe,Germany,PrecisionChef Smart Oven,Appliances,32,899.0,0.1,25891.2
+2025-08-15,Q3,Europe,Germany,TurboBlend Pro Blender,Appliances,57,249.0,0.1,12773.7
+2025-08-15,Q3,Europe,Germany,SmartSizzle Air Fryer,Appliances,97,179.0,0.1,15626.7
+2025-08-15,Q3,Europe,Germany,ChefGrip Knife Set,Accessories,73,129.0,0.05,8946.15
+2025-08-15,Q3,Europe,Germany,Weeknight Meal Kit (monthly),Meal Kits,421,59.0,0.0,24839.0
+2025-08-15,Q3,Europe,Germany,KitchenOS App (annual),Software,243,79.0,0.15,16317.45
+2025-11-14,Q4,Europe,Germany,PrecisionChef Smart Oven,Appliances,40,899.0,0.1,32364.0
+2025-11-14,Q4,Europe,Germany,TurboBlend Pro Blender,Appliances,71,249.0,0.1,15911.1
+2025-11-14,Q4,Europe,Germany,SmartSizzle Air Fryer,Appliances,122,179.0,0.1,19654.2
+2025-11-14,Q4,Europe,Germany,ChefGrip Knife Set,Accessories,91,129.0,0.05,11152.05
+2025-11-14,Q4,Europe,Germany,Weeknight Meal Kit (monthly),Meal Kits,526,59.0,0.0,31034.0
+2025-11-14,Q4,Europe,Germany,KitchenOS App (annual),Software,304,79.0,0.15,20413.6
+2025-02-14,Q1,Asia Pacific,Australia,PrecisionChef Smart Oven,Appliances,25,899.0,0.1,20227.5
+2025-02-14,Q1,Asia Pacific,Australia,TurboBlend Pro Blender,Appliances,43,249.0,0.1,9636.3
+2025-02-14,Q1,Asia Pacific,Australia,SmartSizzle Air Fryer,Appliances,74,179.0,0.1,11921.4
+2025-02-14,Q1,Asia Pacific,Australia,ChefGrip Knife Set,Accessories,56,129.0,0.05,6862.8
+2025-02-14,Q1,Asia Pacific,Australia,Weeknight Meal Kit (monthly),Meal Kits,322,59.0,0.0,18998.0
+2025-02-14,Q1,Asia Pacific,Australia,KitchenOS App (annual),Software,186,79.0,0.15,12489.9
+2025-05-16,Q2,Asia Pacific,Australia,PrecisionChef Smart Oven,Appliances,28,899.0,0.1,22654.8
+2025-05-16,Q2,Asia Pacific,Australia,TurboBlend Pro Blender,Appliances,49,249.0,0.1,10980.9
+2025-05-16,Q2,Asia Pacific,Australia,SmartSizzle Air Fryer,Appliances,83,179.0,0.1,13371.3
+2025-05-16,Q2,Asia Pacific,Australia,ChefGrip Knife Set,Accessories,62,129.0,0.05,7598.1
+2025-05-16,Q2,Asia Pacific,Australia,Weeknight Meal Kit (monthly),Meal Kits,361,59.0,0.0,21299.0
+2025-05-16,Q2,Asia Pacific,Australia,KitchenOS App (annual),Software,208,79.0,0.15,13967.2
+2025-08-15,Q3,Asia Pacific,Australia,PrecisionChef Smart Oven,Appliances,27,899.0,0.1,21845.7
+2025-08-15,Q3,Asia Pacific,Australia,TurboBlend Pro Blender,Appliances,47,249.0,0.1,10532.7
+2025-08-15,Q3,Asia Pacific,Australia,SmartSizzle Air Fryer,Appliances,80,179.0,0.1,12888.0
+2025-08-15,Q3,Asia Pacific,Australia,ChefGrip Knife Set,Accessories,60,129.0,0.05,7353.0
+2025-08-15,Q3,Asia Pacific,Australia,Weeknight Meal Kit (monthly),Meal Kits,348,59.0,0.0,20532.0
+2025-08-15,Q3,Asia Pacific,Australia,KitchenOS App (annual),Software,201,79.0,0.15,13497.15
+2025-11-14,Q4,Asia Pacific,Australia,PrecisionChef Smart Oven,Appliances,33,899.0,0.1,26700.3
+2025-11-14,Q4,Asia Pacific,Australia,TurboBlend Pro Blender,Appliances,59,249.0,0.1,13221.9
+2025-11-14,Q4,Asia Pacific,Australia,SmartSizzle Air Fryer,Appliances,100,179.0,0.1,16110.0
+2025-11-14,Q4,Asia Pacific,Australia,ChefGrip Knife Set,Accessories,75,129.0,0.05,9191.25
+2025-11-14,Q4,Asia Pacific,Australia,Weeknight Meal Kit (monthly),Meal Kits,435,59.0,0.0,25665.0
+2025-11-14,Q4,Asia Pacific,Australia,KitchenOS App (annual),Software,251,79.0,0.15,16854.65
+2025-02-14,Q1,Latin America,Brazil,PrecisionChef Smart Oven,Appliances,15,899.0,0.1,12136.5
+2025-02-14,Q1,Latin America,Brazil,TurboBlend Pro Blender,Appliances,27,249.0,0.1,6050.7
+2025-02-14,Q1,Latin America,Brazil,SmartSizzle Air Fryer,Appliances,46,179.0,0.1,7410.6
+2025-02-14,Q1,Latin America,Brazil,ChefGrip Knife Set,Accessories,34,129.0,0.05,4166.7
+2025-02-14,Q1,Latin America,Brazil,Weeknight Meal Kit (monthly),Meal Kits,198,59.0,0.0,11682.0
+2025-02-14,Q1,Latin America,Brazil,KitchenOS App (annual),Software,114,79.0,0.15,7655.1
+2025-05-16,Q2,Latin America,Brazil,PrecisionChef Smart Oven,Appliances,17,899.0,0.1,13754.7
+2025-05-16,Q2,Latin America,Brazil,TurboBlend Pro Blender,Appliances,30,249.0,0.1,6723.0
+2025-05-16,Q2,Latin America,Brazil,SmartSizzle Air Fryer,Appliances,51,179.0,0.1,8216.1
+2025-05-16,Q2,Latin America,Brazil,ChefGrip Knife Set,Accessories,38,129.0,0.05,4656.9
+2025-05-16,Q2,Latin America,Brazil,Weeknight Meal Kit (monthly),Meal Kits,221,59.0,0.0,13039.0
+2025-05-16,Q2,Latin America,Brazil,KitchenOS App (annual),Software,128,79.0,0.15,8595.2
+2025-08-15,Q3,Latin America,Brazil,PrecisionChef Smart Oven,Appliances,16,899.0,0.1,12945.6
+2025-08-15,Q3,Latin America,Brazil,TurboBlend Pro Blender,Appliances,29,249.0,0.1,6498.9
+2025-08-15,Q3,Latin America,Brazil,SmartSizzle Air Fryer,Appliances,49,179.0,0.1,7893.9
+2025-08-15,Q3,Latin America,Brazil,ChefGrip Knife Set,Accessories,37,129.0,0.05,4534.35
+2025-08-15,Q3,Latin America,Brazil,Weeknight Meal Kit (monthly),Meal Kits,213,59.0,0.0,12567.0
+2025-08-15,Q3,Latin America,Brazil,KitchenOS App (annual),Software,123,79.0,0.15,8259.45
+2025-11-14,Q4,Latin America,Brazil,PrecisionChef Smart Oven,Appliances,21,899.0,0.1,16991.1
+2025-11-14,Q4,Latin America,Brazil,TurboBlend Pro Blender,Appliances,36,249.0,0.1,8067.6
+2025-11-14,Q4,Latin America,Brazil,SmartSizzle Air Fryer,Appliances,62,179.0,0.1,9988.2
+2025-11-14,Q4,Latin America,Brazil,ChefGrip Knife Set,Accessories,46,129.0,0.05,5637.3
+2025-11-14,Q4,Latin America,Brazil,Weeknight Meal Kit (monthly),Meal Kits,267,59.0,0.0,15753.0
+2025-11-14,Q4,Latin America,Brazil,KitchenOS App (annual),Software,154,79.0,0.15,10341.1
